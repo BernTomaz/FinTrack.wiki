@@ -1,4 +1,4 @@
-# Wiki do FinTrack
+# Wiki FinTrack
 
 Esta página organiza a documentação do projeto. A fonte oficial continua sendo a pasta `docs/` versionada junto com o código.
 
